@@ -96,6 +96,46 @@ module "vnet" {
 
 ---
 
+## Step-by-Step Execution Guide
+
+### Prerequisites
+- **Terraform** `>= 1.5.0`
+- **Azure CLI** (`az`) for live deployment
+
+### Execution Steps
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/gunjankumargaurav7350/terraform-azure-modules.git
+   cd terraform-azure-modules
+   ```
+2. **Format & validate the root composition and all child modules**
+   ```bash
+   terraform fmt -check -recursive
+   terraform init -backend=false
+   terraform validate
+   ```
+3. **Run module unit tests & validate individual examples**
+   ```bash
+   terraform -chdir=modules/vnet test
+   terraform -chdir=modules/vnet/examples/complete init -backend=false && terraform -chdir=modules/vnet/examples/complete validate
+   ```
+4. **Authenticate and configure remote backend**
+   ```bash
+   az login
+   az account set --subscription "<SUBSCRIPTION_ID>"
+   terraform init
+   ```
+5. **Plan and apply the root composition**
+   ```bash
+   terraform plan -out=tfplan
+   terraform apply tfplan
+   ```
+6. **Teardown (when finished)**
+   ```bash
+   terraform destroy
+   ```
+---
+
 ## 👤 Author
 **Gunjan Kumar Gaurav**  
 *Senior Cloud & DevSecOps Consultant*  
