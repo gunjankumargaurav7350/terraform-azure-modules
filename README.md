@@ -5,7 +5,7 @@
 [![Design Pattern](https://img.shields.io/badge/Design%20Pattern-for__each%20Modular-success?style=for-the-badge)](https://developer.hashicorp.com/terraform/language/meta-arguments/for_each)
 [![State Locking](https://img.shields.io/badge/Remote%20State-Azure%20Blob%20Lease-blue?style=for-the-badge)](https://learn.microsoft.com)
 
-Enterprise-grade, modular Terraform library for **Microsoft Azure** written and curated by **Gunjan Kumar Gaurav** (Senior Cloud & DevSecOps Consultant). Designed around strict `for_each` declarative patterns, state locking, and isolated reusable module directories with examples and automated tests.
+Enterprise-grade, modular Terraform library for **Microsoft Azure** written and curated by **Gunjan Kumar Gaurav** (Cloud and DevOps Engineer). Designed around strict `for_each` declarative patterns, state locking, and isolated reusable module directories with examples and automated tests.
 
 ---
 
@@ -138,5 +138,5 @@ module "vnet" {
 
 ## 👤 Author
 **Gunjan Kumar Gaurav**  
-*Senior Cloud & DevSecOps Consultant*  
+*Cloud and DevOps Engineer*  
 [LinkedIn Profile](https://linkedin.com/in/gunjan-gaurav) • [GitHub](https://github.com/gunjankumargaurav7350)
